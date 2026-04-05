@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma academica para consulta de calificacion final y confirmacion de enterado.">
+  <title>Plataforma Academica | Consulta de Calificaciones</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+
+  <div class="bg-animated">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="main-container">
+
+    <!-- VISTA 1: BIENVENIDA -->
+    <section id="vista-welcome" class="vista active">
+      <div class="hero">
+        <div class="hero__badge"><span>🎓</span><span>Plataforma Academica 2025</span></div>
+        <h1 class="hero__title">Consulta tu Calificacion Final</h1>
+        <p class="hero__subtitle">Selecciona tu grupo para consultar tu calificacion final y confirmar que estas enterado.</p>
+      </div>
+
+      <!-- Seccion Clases Sabado -->
+      <div class="day-section">
+        <div class="day-section__header">
+          <span class="day-section__icon">📅</span>
+          <h2 class="day-section__title">Clases Sabado</h2>
+        </div>
+        <div id="grupos-grid-sabado" class="grupos-grid"></div>
+      </div>
+
+      <!-- Seccion Clases Domingo -->
+      <div class="day-section">
+        <div class="day-section__header">
+          <span class="day-section__icon">📅</span>
+          <h2 class="day-section__title">Clases Domingo</h2>
+        </div>
+        <div id="grupos-grid-domingo" class="grupos-grid">
+          <div class="day-section__empty">
+            <span style="font-size: 2rem;">📭</span>
+            <p>No hay grupos registrados para Domingo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 40px;">
+        <a href="admin.html" class="btn btn--ghost btn--sm" style="border-radius: 50px;">🔒 Acceso Maestro</a>
+      </div>
+    </section>
+
+    <!-- VISTA 2: CONTRASEÑA -->
+    <section id="vista-password" class="vista">
+      <button class="back-btn" data-back="welcome">← Regresar a Grupos</button>
+      <div class="glass-panel">
+        <div class="text-center mb-3">
+          <div style="font-size: 3rem; margin-bottom: 16px;">🔐</div>
+          <h2 class="section-title">Acceso al Grupo</h2>
+          <p id="password-grupo-name" class="section-subtitle"></p>
+        </div>
+        <div class="info-banner">
+          <span class="info-banner__icon">ℹ️</span>
+          <div>Ingresa la contraseña proporcionada por tu profesor.</div>
+        </div>
+        <div id="msg-password" class="msg"></div>
+        <form id="password-form">
+          <div class="form-group">
+            <label class="form-label" for="input-password">Contraseña del grupo</label>
+            <input type="password" id="input-password" class="form-input" placeholder="Ingresa la contraseña..." required>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">🔓 Entrar al Grupo</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- VISTA 3: IDENTIFICACIÓN -->
+    <section id="vista-identity" class="vista">
+      <button class="back-btn" data-back="password">← Regresar</button>
+      <div class="glass-panel">
+        <div class="text-center mb-3">
+          <div style="font-size: 3rem; margin-bottom: 16px;">👤</div>
+          <h2 class="section-title">Identificate</h2>
+          <p id="identity-grupo-name" class="section-subtitle"></p>
+        </div>
+        <div class="tabs" style="margin-bottom: 24px;">
+          <button type="button" class="tab-btn active" data-identity-method="nombre">✏️ Por Nombre</button>
+          <button type="button" class="tab-btn" data-identity-method="lista">🔢 Por No. de Lista</button>
+        </div>
+        <div id="msg-identity" class="msg"></div>
+        <form id="identity-form">
+          <div id="group-nombre" class="form-group">
+            <label class="form-label" for="input-nombre">Nombre Completo</label>
+            <input type="text" id="input-nombre" class="form-input" placeholder="Ej: Juan Carlos Lopez Martinez">
+            <div class="info-banner info-banner--warning" style="margin-top: 14px;">
+              <span class="info-banner__icon">⚠️</span>
+              <div>
+                <strong style="color: #fbbf24;">Instrucciones:</strong>
+                <ul style="margin: 4px 0 0; padding-left: 18px; line-height: 1.8; font-size: 0.85rem;">
+                  <li>Escribe tu nombre completo <strong>SIN acentos</strong>.</li>
+                  <li>Ejemplo: <em>"Juan Carlos Lopez Martinez"</em></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div id="group-lista" class="form-group" style="display: none;">
+            <label class="form-label" for="input-lista">Numero de Lista</label>
+            <input type="number" id="input-lista" class="form-input" min="1" placeholder="Ej: 1, 2, 3...">
+            <div class="info-banner" style="margin-top: 14px;">
+              <span class="info-banner__icon">ℹ️</span>
+              <div style="font-size: 0.85rem;">Ingresa tu numero de lista del <strong>1</strong> al <strong id="lista-max">42</strong>.</div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">🔍 Buscar mi Calificacion</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- VISTA 4: DASHBOARD (Solo calificacion final + Enterado) -->
+    <section id="vista-dashboard" class="vista">
+      <button class="back-btn" data-back="welcome">← Regresar al Inicio</button>
+      <div class="glass-panel glass-panel--wide">
+
+        <!-- Student Info -->
+        <div class="student-info-card">
+          <div id="student-avatar" class="student-avatar">JC</div>
+          <div>
+            <div id="student-name" class="student-info__name">—</div>
+            <div id="student-matricula" class="student-info__matricula">—</div>
+            <div id="student-grupo" class="student-info__grupo">—</div>
+          </div>
+          <div style="margin-left: auto;" id="grade-status"></div>
+        </div>
+
+        <!-- Calificacion Final Grande -->
+        <div class="final-grade-hero">
+          <div class="final-grade-hero__icon">📊</div>
+          <div class="final-grade-hero__label">CALIFICACION FINAL</div>
+          <div id="promedio-value" class="final-grade-hero__value">—</div>
+          <div id="promedio-detail" class="final-grade-hero__detail"></div>
+          <div id="promedio-status-text" class="final-grade-hero__status"></div>
+        </div>
+
+        <!-- Botones: Enterado y Salir -->
+        <div id="enterado-section" class="dashboard-actions">
+          <button id="btn-enterado" class="btn btn--enterado btn--lg">
+            <span class="btn-enterado__icon">✅</span>
+            <span class="btn-enterado__text">Enterado</span>
+          </button>
+          <button class="btn btn--salir btn--lg" data-back="welcome">
+            <span>🚪</span>
+            <span>Salir</span>
+          </button>
+          <div id="enterado-fecha" style="margin-top: 8px; font-size: 0.78rem; color: var(--text-muted); grid-column: 1 / -1; text-align: center;"></div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Modal confirmación -->
+  <div id="modal-confirmation" class="modal-overlay">
+    <div class="modal">
+      <div class="confirmation-check">
+        <div class="confirmation-check__icon">✅</div>
+        <div class="confirmation-check__text">¡Enterado Confirmado!</div>
+        <p style="color: var(--text-secondary); margin-top: 12px; font-size: 0.88rem;">Tu confirmacion ha sido registrada exitosamente.</p>
+        <button class="btn btn--ghost btn--lg mt-3 modal-close" style="margin: 16px auto 0; display: block;">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer"><p>© 2025 Plataforma Academica — by <strong>Roque</strong></p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/data2.js"></script>
+  <script src="js/data3.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
+

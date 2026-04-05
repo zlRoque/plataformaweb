@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel del maestro — gestiona grupos, calificaciones y confirmaciones de enterado.">
+  <title>Panel del Maestro | Plataforma Academica</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+</head>
+<body>
+
+  <div class="bg-animated">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="main-container">
+
+    <!-- LOGIN -->
+    <section id="admin-login" class="admin-vista active vista vista--centered">
+      <div class="glass-panel">
+        <div class="text-center mb-3">
+          <div style="font-size: 3rem; margin-bottom: 16px;">⚙️</div>
+          <h1 class="section-title">Panel del Maestro</h1>
+          <p class="section-subtitle">Ingresa la contraseña maestra.</p>
+        </div>
+        <div id="admin-msg-login" class="msg"></div>
+        <form id="admin-login-form">
+          <div class="form-group">
+            <label class="form-label" for="admin-password-input">Contraseña</label>
+            <input type="password" id="admin-password-input" class="form-input" placeholder="Contraseña maestra..." required>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">🔐 Ingresar</button>
+        </form>
+        <div class="text-center mt-3">
+          <a href="index.html" style="color: var(--text-muted); font-size: 0.82rem; text-decoration: none;">← Volver al sitio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="admin-dashboard" class="admin-vista vista vista--no-padding">
+
+      <div class="admin-header">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 1.3rem;">⚙️</span>
+          <div>
+            <div class="admin-header__title">Panel del Maestro</div>
+            <div style="font-size: 0.72rem; color: var(--text-muted);">Plataforma Academica 2025</div>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <a href="index.html" class="btn btn--ghost btn--sm">🏠 Sitio</a>
+          <button id="admin-logout" class="btn btn--ghost btn--sm">🚪 Salir</button>
+        </div>
+      </div>
+
+      <div style="padding: 24px 32px; position: relative; z-index: 1; flex: 1;">
+
+        <!-- Stats -->
+        <div class="admin-stats">
+          <div class="stat-card" data-stat-action="grupos">
+            <div id="stat-grupos" class="stat-card__value">0</div>
+            <div class="stat-card__label">📚 Grupos</div>
+          </div>
+          <div class="stat-card" data-stat-action="estudiantes">
+            <div id="stat-estudiantes" class="stat-card__value">0</div>
+            <div class="stat-card__label">👥 Estudiantes</div>
+          </div>
+          <div class="stat-card" data-stat-action="notificaciones">
+            <div id="stat-notificaciones" class="stat-card__value">0</div>
+            <div class="stat-card__label">🔔 Notificaciones</div>
+          </div>
+          <div class="stat-card" data-stat-action="confirmaciones">
+            <div id="stat-confirmaciones" class="stat-card__value">0</div>
+            <div class="stat-card__label">✅ Enterados</div>
+          </div>
+          <div class="stat-card" data-stat-action="estudiantes">
+            <div id="stat-sin-confirmar" class="stat-card__value">0</div>
+            <div class="stat-card__label">⏳ Sin Confirmar</div>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+          <button type="button" class="tab-btn active" data-admin-tab="grupos">📚 Grupos</button>
+          <button type="button" class="tab-btn" data-admin-tab="notificaciones">🔔 Notificaciones <span id="notif-count" class="notif-badge" style="display:none;">0</span></button>
+          <button type="button" class="tab-btn" data-admin-tab="estudiantes">👥 Estudiantes</button>
+        </div>
+
+        <!-- Tab: Grupos -->
+        <div id="admin-tab-grupos" class="admin-tab-content active">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+            <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.2rem; font-weight: 700;">Grupos</h2>
+            <p style="color: var(--text-muted); font-size: 0.78rem;">Clic en un grupo para ver alumnos</p>
+          </div>
+          <div id="admin-grupos-list" class="grupos-grid" style="max-width: 100%;"></div>
+        </div>
+
+        <!-- Tab: Notificaciones -->
+        <div id="admin-tab-notificaciones" class="admin-tab-content">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+            <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.2rem; font-weight: 700;">Notificaciones</h2>
+            <button id="admin-clear-notifs" class="btn btn--ghost btn--sm">🗑️ Limpiar</button>
+          </div>
+          <div id="admin-notifications-list"></div>
+        </div>
+
+        <!-- Tab: Estudiantes -->
+        <div id="admin-tab-estudiantes" class="admin-tab-content">
+          <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">Todos los Estudiantes</h2>
+          <div id="admin-students-list"></div>
+        </div>
+
+      </div>
+
+      <footer class="site-footer"><p>© 2025 Plataforma Academica — by <strong>Roque</strong></p></footer>
+    </section>
+
+  </div>
+
+  <!-- Modal -->
+  <div id="modal-admin" class="modal-overlay">
+    <div class="modal" style="max-width: 820px;">
+      <div style="display: flex; justify-content: flex-end; margin-bottom: 6px;">
+        <button class="btn btn--ghost btn--sm modal-close">✕ Cerrar</button>
+      </div>
+      <div id="modal-admin-content"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/data2.js"></script>
+  <script src="js/data3.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>
+
