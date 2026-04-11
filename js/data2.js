@@ -1234,558 +1234,262 @@ GRUPOS.push(
     password: "iia2a25",
     color: "#f97316",
     icono: "🔬",
-    dia: "sabado",
-    rubrica: RUBRICA,
+        rubrica: RUBRICA_FINAL,
     estudiantes: [
       {
         matricula: "2024030",
         nombre: "Aguilar Acevedo Josue",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 28.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024031",
         nombre: "Alvarado Santiago Juan Antonio",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 0, justificadas: 3 }
+        calificaciones: { "Calificación Final": { valor: 29.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024032",
         nombre: "Calamaco Romero Brandon",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 28.4, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024033",
         nombre: "Canales Hernandez Jessica Guadalupe",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024034",
         nombre: "Cleto Favela Alexa Guadalupe",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 28.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024035",
         nombre: "Cruz Tovar Melany",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 28.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024036",
         nombre: "Cruz Tovar Melissa",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 28.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024037",
         nombre: "De La Rosa Barron Juan Pablo",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 5, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 23.4, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024038",
         nombre: "De La Rosa Barron Paola Selene",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024039",
         nombre: "Delgado Morales Juan Carlos",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024040",
         nombre: "Escobedo Gutierrez Jose Lorenzo",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024041",
         nombre: "Francisco Caseres Xochil Xitlalli",
-        calificaciones: {
-          "Proyecto 1": { valor: 5, observacion: "" },
-          "Proyecto 2": { valor: 5, observacion: "" },
-          "Actividades": { valor: 3, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 0, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 21.7, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024042",
         nombre: "Gomez Zafiro Valentin",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024043",
         nombre: "Gonzalez Lopez Jorge Alfredo",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.5, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024044",
         nombre: "Guerrero Chavez Valeria Michelle",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024045",
         nombre: "Herrera Rivas Buena Ventura",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 26.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024046",
         nombre: "Lerma Leal Karen Jazmin",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.5, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024047",
         nombre: "Lozano Lozano Rosa Mariela",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.5, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024048",
         nombre: "Machucho Luna Johana Lizeth",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024049",
         nombre: "Mar Hernandez Jeniffer Andrea",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 5, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 23.4, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024050",
         nombre: "Ramos Lopez Fabian",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024051",
         nombre: "Reyna Hernandez Luis German",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024052",
         nombre: "Robles Carrasco Neblys Alan",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 5, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 24.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024053",
         nombre: "Rosales Herrera Johana",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 0, justificadas: 3 }
+        calificaciones: { "Calificación Final": { valor: 29.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024054",
         nombre: "Saenz Jimenez Fernando",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024055",
         nombre: "Sanchez Delgado Dina Maria",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 24.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024056",
         nombre: "Segura Lozano Priscila Ibeth",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.5, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024057",
         nombre: "Solis Gomez Oscar",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024058",
         nombre: "Vidaña Martin",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024059",
         nombre: "Zamora Chavez Gabriela",
-        calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
-        },
+        calificaciones: { "Calificación Final": { valor: 0.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024060",
         nombre: "David Orlando Amado Serna",
-        calificaciones: {
-          "Proyecto 1": { valor: 5, observacion: "" },
-          "Proyecto 2": { valor: 4, observacion: "" },
-          "Actividades": { valor: 3, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 2, observacion: "" },
-          "Resolucion de Conflictos": { valor: 2, observacion: "" }
-        },
-        faltas: { injustificadas: 0, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 18.7, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024061",
         nombre: "Luis Brando Vega Perez",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024062",
         nombre: "Pedro Ricardo Machorro Gonzalez",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 5, observacion: "" },
-          "Actividades": { valor: 3, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024063",
         nombre: "Felipe De Jesus Dominguez Ocaña",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 24.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024064",
         nombre: "Joel Salas Arrieta",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 0 }
+        calificaciones: { "Calificación Final": { valor: 27.8, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024065",
         nombre: "Julian Meza Gutierrez",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 24.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024066",
         nombre: "Hector Aguilera Vega",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.5, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024067",
         nombre: "Julio Cesar Saucedo Grado",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
-        faltas: { injustificadas: 1, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 27.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024068",
         nombre: "Nanci Lopez Marquez",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 2, justificadas: 1 }
+        calificaciones: { "Calificación Final": { valor: 28.5, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024069",
         nombre: "Gonzalez Altamirano Miguel Antonio",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 0, justificadas: 3 }
+        calificaciones: { "Calificación Final": { valor: 29.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024070",
         nombre: "Leslye Daniela Cabellero Mercado",
-        calificaciones: {
-          "Proyecto 1": { valor: 7, observacion: "" },
-          "Proyecto 2": { valor: 7, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 4, observacion: "" },
-          "Pensamiento Critico": { valor: 4, observacion: "" },
-          "Resolucion de Conflictos": { valor: 4, observacion: "" }
-        },
-        faltas: { injustificadas: 0, justificadas: 3 }
+        calificaciones: { "Calificación Final": { valor: 29.1, observacion: "" } },
+        faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
         matricula: "2024071",
         nombre: "Sarabia Ramirez Salvador",
-        calificaciones: {
-          "Proyecto 1": { valor: 6, observacion: "" },
-          "Proyecto 2": { valor: 6, observacion: "" },
-          "Actividades": { valor: 4, observacion: "" },
-          "Trabajo en Equipo": { valor: 3, observacion: "" },
-          "Pensamiento Critico": { valor: 3, observacion: "" },
-          "Resolucion de Conflictos": { valor: 3, observacion: "" }
-        },
+        calificaciones: { "Calificación Final": { valor: 25.0, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       }
     ]
-  }
-,
+  },
   {
     id: "prog2-iis4ab",
     nombre: "IIS 4A - 4B",
