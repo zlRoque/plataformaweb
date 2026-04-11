@@ -117,7 +117,7 @@
       const listaMax = document.getElementById('lista-max');
       if (listaMax) listaMax.textContent = state.currentGrupo.estudiantes.length;
       hideMessage('msg-identity');
-      document.querySelector('[data-identity-method="nombre"]').click();
+      document.querySelector('[data-identity-method="lista"]').click();
     } else {
       showMessage('msg-password', 'Contraseña incorrecta.', 'error');
       input.value = ''; input.focus();

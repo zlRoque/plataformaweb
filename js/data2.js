@@ -9,7 +9,7 @@ GRUPOS.push(
     nombre: "IIA 4A",
     materia: "Programacion de Computadoras II",
     semestre: "2025-B",
-    password: "iia4a2025",
+    password: "iia4a25",
     color: "#22c55e",
     icono: "🤖",
     dia: "sabado",
@@ -594,7 +594,7 @@ GRUPOS.push(
     nombre: "LLA/IGE 2A",
     materia: "Programacion de Computadoras I",
     semestre: "2025-B",
-    password: "lla2a2025",
+    password: "lla2a25",
     color: "#f59e0b",
     icono: "📊",
     dia: "sabado",
@@ -669,12 +669,12 @@ GRUPOS.push(
         matricula: "2024025",
         nombre: "Armenta Karla Alejandra",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -682,12 +682,12 @@ GRUPOS.push(
         matricula: "2024026",
         nombre: "Ayala Gomez Azul Paola",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 7, observacion: "" },
+          "Proyecto 2": { valor: 7, observacion: "" },
+          "Actividades": { valor: 4, observacion: "" },
+          "Trabajo en Equipo": { valor: 4, observacion: "" },
+          "Pensamiento Critico": { valor: 3.4, observacion: "" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -812,12 +812,12 @@ GRUPOS.push(
         matricula: "2024106",
         nombre: "Guzman Avendaño Geraldine",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -825,12 +825,12 @@ GRUPOS.push(
         matricula: "2024107",
         nombre: "Hernandez Cruz Isai",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 7, observacion: "" },
+          "Proyecto 2": { valor: 7, observacion: "" },
+          "Actividades": { valor: 4, observacion: "" },
+          "Trabajo en Equipo": { valor: 4, observacion: "" },
+          "Pensamiento Critico": { valor: 4, observacion: "" },
+          "Resolucion de Conflictos": { valor: 1, observacion: "" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -916,12 +916,12 @@ GRUPOS.push(
         matricula: "2024114",
         nombre: "Muñoz Barroso Libna Melani",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -929,12 +929,12 @@ GRUPOS.push(
         matricula: "2024115",
         nombre: "Nava Granados Jose Luis",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 7, observacion: "" },
+          "Proyecto 2": { valor: 7, observacion: "" },
+          "Actividades": { valor: 4, observacion: "" },
+          "Trabajo en Equipo": { valor: 4, observacion: "" },
+          "Pensamiento Critico": { valor: 1.7, observacion: "" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -942,12 +942,12 @@ GRUPOS.push(
         matricula: "2024116",
         nombre: "Ochoa Ramirez Jessica Laura",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -955,12 +955,12 @@ GRUPOS.push(
         matricula: "2024117",
         nombre: "Osorio Palacios Breysy",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -968,12 +968,12 @@ GRUPOS.push(
         matricula: "2024118",
         nombre: "Piñon Jimenez Jose Angel",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -994,12 +994,12 @@ GRUPOS.push(
         matricula: "2024120",
         nombre: "Ramirez Gonzalez Bethzy",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 7, observacion: "" },
+          "Proyecto 2": { valor: 7, observacion: "" },
+          "Actividades": { valor: 4, observacion: "" },
+          "Trabajo en Equipo": { valor: 4, observacion: "" },
+          "Pensamiento Critico": { valor: 2, observacion: "" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1020,12 +1020,12 @@ GRUPOS.push(
         matricula: "2024122",
         nombre: "Rios Adame Andrea Jaqueline",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 7, observacion: "" },
+          "Proyecto 2": { valor: 7, observacion: "" },
+          "Actividades": { valor: 4, observacion: "" },
+          "Trabajo en Equipo": { valor: 4, observacion: "" },
+          "Pensamiento Critico": { valor: 4, observacion: "" },
+          "Resolucion de Conflictos": { valor: 1, observacion: "" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1059,12 +1059,12 @@ GRUPOS.push(
         matricula: "2024125",
         nombre: "Rodas Carrillo Victor Alejandro",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1085,12 +1085,12 @@ GRUPOS.push(
         matricula: "2024127",
         nombre: "Rodriguez Ramirez Yajaira Ivonne",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1111,12 +1111,12 @@ GRUPOS.push(
         matricula: "2024129",
         nombre: "Sanchez Silva Joselyn Sujey",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 7, observacion: "" },
+          "Proyecto 2": { valor: 7, observacion: "" },
+          "Actividades": { valor: 4, observacion: "" },
+          "Trabajo en Equipo": { valor: 4, observacion: "" },
+          "Pensamiento Critico": { valor: 4, observacion: "" },
+          "Resolucion de Conflictos": { valor: 1, observacion: "" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1137,12 +1137,12 @@ GRUPOS.push(
         matricula: "2024131",
         nombre: "Talamantes Navarro Naydelin Pamela",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1150,12 +1150,12 @@ GRUPOS.push(
         matricula: "2024132",
         nombre: "Vega Perez Valeria Scarleth",
         calificaciones: {
-          "Proyecto 1": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Proyecto 2": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Actividades": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Trabajo en Equipo": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Pensamiento Critico": { valor: null, observacion: "Calificacion aun no capturada" },
-          "Resolucion de Conflictos": { valor: null, observacion: "Calificacion aun no capturada" }
+          "Proyecto 1": { valor: 0, observacion: "Sin actividad" },
+          "Proyecto 2": { valor: 0, observacion: "Sin actividad" },
+          "Actividades": { valor: 0, observacion: "Sin actividad" },
+          "Trabajo en Equipo": { valor: 0, observacion: "Sin actividad" },
+          "Pensamiento Critico": { valor: 0, observacion: "Sin actividad" },
+          "Resolucion de Conflictos": { valor: 0, observacion: "Sin actividad" }
         },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
@@ -1231,7 +1231,7 @@ GRUPOS.push(
     nombre: "IIA/ISF/IS 2A",
     materia: "Programacion de Computadoras I",
     semestre: "2025-B",
-    password: "iia2a2025",
+    password: "iia2a25",
     color: "#f97316",
     icono: "🔬",
     dia: "sabado",
@@ -1791,7 +1791,7 @@ GRUPOS.push(
     nombre: "IIS 4A - 4B",
     materia: "Programacion de Computadoras II",
     semestre: "2025-B",
-    password: "iis4a2025",
+    password: "iis4a25",
     color: "#0d9488",
     icono: "🖥️",
     dia: "sabado",

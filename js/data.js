@@ -27,7 +27,7 @@ const GRUPOS = [
     nombre: "IIS 2A",
     materia: "Programacion de Computadoras I",
     semestre: "2025-B",
-    password: "iis2a2025",
+    password: "iis2a25",
     color: "#10b981",
     icono: "💻",
     dia: "sabado",

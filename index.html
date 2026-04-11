@@ -88,12 +88,20 @@
           <p id="identity-grupo-name" class="section-subtitle"></p>
         </div>
         <div class="tabs" style="margin-bottom: 24px;">
-          <button type="button" class="tab-btn active" data-identity-method="nombre">✏️ Por Nombre</button>
-          <button type="button" class="tab-btn" data-identity-method="lista">🔢 Por No. de Lista</button>
+          <button type="button" class="tab-btn active" data-identity-method="lista">🔢 Por No. de Lista</button>
+          <button type="button" class="tab-btn" data-identity-method="nombre">✏️ Por Nombre</button>
         </div>
         <div id="msg-identity" class="msg"></div>
         <form id="identity-form">
-          <div id="group-nombre" class="form-group">
+          <div id="group-lista" class="form-group">
+            <label class="form-label" for="input-lista">Numero de Lista</label>
+            <input type="number" id="input-lista" class="form-input" min="1" placeholder="Ej: 1, 2, 3...">
+            <div class="info-banner" style="margin-top: 14px;">
+              <span class="info-banner__icon">ℹ️</span>
+              <div style="font-size: 0.85rem;">Ingresa tu numero de lista del <strong>1</strong> al <strong id="lista-max">42</strong>.</div>
+            </div>
+          </div>
+          <div id="group-nombre" class="form-group" style="display: none;">
             <label class="form-label" for="input-nombre">Nombre Completo</label>
             <input type="text" id="input-nombre" class="form-input" placeholder="Ej: Juan Carlos Lopez Martinez">
             <div class="info-banner info-banner--warning" style="margin-top: 14px;">
@@ -105,14 +113,6 @@
                   <li>Ejemplo: <em>"Juan Carlos Lopez Martinez"</em></li>
                 </ul>
               </div>
-            </div>
-          </div>
-          <div id="group-lista" class="form-group" style="display: none;">
-            <label class="form-label" for="input-lista">Numero de Lista</label>
-            <input type="number" id="input-lista" class="form-input" min="1" placeholder="Ej: 1, 2, 3...">
-            <div class="info-banner" style="margin-top: 14px;">
-              <span class="info-banner__icon">ℹ️</span>
-              <div style="font-size: 0.85rem;">Ingresa tu numero de lista del <strong>1</strong> al <strong id="lista-max">42</strong>.</div>
             </div>
           </div>
           <button type="submit" class="btn btn--primary btn--block btn--lg">🔍 Buscar mi Calificacion</button>
