@@ -192,7 +192,7 @@ const GRUPOS = [
       {
         matricula: "2024028",
         nombre: "Machorro Gonzalez Pedro Ricardo",
-        calificaciones: { "Calificación Final": { valor: 24.70, observacion: "" } },
+        calificaciones: { "Calificación Final": { valor: 24.00, observacion: "" } },
         faltas: { injustificadas: 0, justificadas: 0 }
       },
       {
