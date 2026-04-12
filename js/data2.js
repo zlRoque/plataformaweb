@@ -11,7 +11,7 @@ GRUPOS.push(
     semestre: "2025-B",
     password: "iia4a25",
     color: "#22c55e",
-    icono: "🤖",
+    icono: "⚙️",
     dia: "sabado",
     rubrica: RUBRICA_FINAL,
     estudiantes: [
@@ -288,7 +288,7 @@ GRUPOS.push(
     semestre: "2025-B",
     password: "lla2a25",
     color: "#f59e0b",
-    icono: "📊",
+    icono: "📦",
     dia: "sabado",
     rubrica: RUBRICA_FINAL,
     estudiantes: [
@@ -854,7 +854,7 @@ GRUPOS.push(
     semestre: "2025-B",
     password: "iis4a25",
     color: "#0d9488",
-    icono: "🖥️",
+    icono: "💻",
     dia: "sabado",
     rubrica: RUBRICA_FINAL,
     estudiantes: [
