@@ -590,7 +590,8 @@ GRUPOS.push(
     password: "iia2a25",
     color: "#f97316",
     icono: "🔬",
-        rubrica: RUBRICA_FINAL,
+    dia: "sabado",
+    rubrica: RUBRICA_FINAL,
     estudiantes: [
       {
         matricula: "2024030",
